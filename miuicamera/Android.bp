@@ -1,0 +1,327 @@
+// SPDX-License-Identifier: Apache-2.0
+
+soong_namespace {}
+
+android_app_import {
+    name: "MiuiCamera",
+    apk: "product/priv-app/MiuiCamera/MiuiCamera.apk",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    compile_multilib: "64",
+    dex_preopt: {
+        enabled: false,
+    },
+    // Legacy uses-library JARs are installed by the device tree.
+    enforce_uses_libs: false,
+    required: [
+        "bouquet_MiuiCamera_libCameraEffectJNI_link",
+        "bouquet_MiuiCamera_libarc_layer_sgl_link",
+        "bouquet_MiuiCamera_libarcsoft_wideselfie_link",
+        "bouquet_MiuiCamera_libcamera_algoup_jni.xiaomi_link",
+        "bouquet_MiuiCamera_libcamera_arcsoft_beautyshot_link",
+        "bouquet_MiuiCamera_libcamera_arcsoft_handgesture_link",
+        "bouquet_MiuiCamera_libcamera_beauty_mpbase_link",
+        "bouquet_MiuiCamera_libcamera_handgesture_mpbase_link",
+        "bouquet_MiuiCamera_libcamera_mianode_jni.xiaomi_link",
+        "bouquet_MiuiCamera_libcamera_wideselfie_mpbase_link",
+        "bouquet_MiuiCamera_libcom.xiaomi.camera.requestutil_link",
+        "bouquet_MiuiCamera_libhandengine.arcsoft_link",
+        "bouquet_MiuiCamera_libjni_arcsoft_beautyshot_link",
+        "bouquet_MiuiCamera_libjni_jpegutil_xiaomi_link",
+        "bouquet_MiuiCamera_libjni_wideselfie_link",
+        "bouquet_MiuiCamera_libmorpho_memory_allocator_link",
+        "bouquet_MiuiCamera_libmorpho_panorama_gp3_link",
+        "bouquet_MiuiCamera_libmorpho_sensor_fusion_link",
+    ],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libCameraEffectJNI_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libCameraEffectJNI.so",
+    symlink_target: "/vendor/lib64/libCameraEffectJNI.so",
+    required: ["bouquet_miui_libCameraEffectJNI"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libarc_layer_sgl_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libarc_layer_sgl.so",
+    symlink_target: "/vendor/lib64/libarc_layer_sgl.so",
+    required: ["bouquet_miui_libarc_layer_sgl"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libarcsoft_wideselfie_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libarcsoft_wideselfie.so",
+    symlink_target: "/vendor/lib64/libarcsoft_wideselfie.so",
+    required: ["bouquet_miui_libarcsoft_wideselfie"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_algoup_jni.xiaomi_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_algoup_jni.xiaomi.so",
+    symlink_target: "/vendor/lib64/libcamera_algoup_jni.xiaomi.so",
+    required: ["bouquet_miui_libcamera_algoup_jni.xiaomi"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_arcsoft_beautyshot_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_arcsoft_beautyshot.so",
+    symlink_target: "/vendor/lib64/libcamera_arcsoft_beautyshot.so",
+    required: ["bouquet_miui_libcamera_arcsoft_beautyshot"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_arcsoft_handgesture_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_arcsoft_handgesture.so",
+    symlink_target: "/vendor/lib64/libcamera_arcsoft_handgesture.so",
+    required: ["bouquet_miui_libcamera_arcsoft_handgesture"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_beauty_mpbase_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_beauty_mpbase.so",
+    symlink_target: "/vendor/lib64/libcamera_beauty_mpbase.so",
+    required: ["bouquet_miui_libcamera_beauty_mpbase"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_handgesture_mpbase_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_handgesture_mpbase.so",
+    symlink_target: "/vendor/lib64/libcamera_handgesture_mpbase.so",
+    required: ["bouquet_miui_libcamera_handgesture_mpbase"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_mianode_jni.xiaomi_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_mianode_jni.xiaomi.so",
+    symlink_target: "/vendor/lib64/libcamera_mianode_jni.xiaomi.so",
+    required: ["bouquet_miui_libcamera_mianode_jni.xiaomi"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcamera_wideselfie_mpbase_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_wideselfie_mpbase.so",
+    symlink_target: "/vendor/lib64/libcamera_wideselfie_mpbase.so",
+    required: ["bouquet_miui_libcamera_wideselfie_mpbase"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libcom.xiaomi.camera.requestutil_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcom.xiaomi.camera.requestutil.so",
+    symlink_target: "/vendor/lib64/libcom.xiaomi.camera.requestutil.so",
+    required: ["bouquet_miui_libcom.xiaomi.camera.requestutil"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libhandengine.arcsoft_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libhandengine.arcsoft.so",
+    symlink_target: "/vendor/lib64/libhandengine.arcsoft.so",
+    required: ["bouquet_miui_libhandengine.arcsoft"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libjni_arcsoft_beautyshot_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libjni_arcsoft_beautyshot.so",
+    symlink_target: "/vendor/lib64/libjni_arcsoft_beautyshot.so",
+    required: ["bouquet_miui_libjni_arcsoft_beautyshot"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libjni_jpegutil_xiaomi_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libjni_jpegutil_xiaomi.so",
+    symlink_target: "/vendor/lib64/libjni_jpegutil_xiaomi.so",
+    required: ["bouquet_miui_libjni_jpegutil_xiaomi"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libjni_wideselfie_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libjni_wideselfie.so",
+    symlink_target: "/vendor/lib64/libjni_wideselfie.so",
+    required: ["bouquet_miui_libjni_wideselfie"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libmorpho_memory_allocator_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmorpho_memory_allocator.so",
+    symlink_target: "/vendor/lib64/libmorpho_memory_allocator.so",
+    required: ["bouquet_miui_libmorpho_memory_allocator"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libmorpho_panorama_gp3_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmorpho_panorama_gp3.so",
+    symlink_target: "/vendor/lib64/libmorpho_panorama_gp3.so",
+    required: ["bouquet_miui_libmorpho_panorama_gp3"],
+}
+
+install_symlink {
+    name: "bouquet_MiuiCamera_libmorpho_sensor_fusion_link",
+    product_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmorpho_sensor_fusion.so",
+    symlink_target: "/vendor/lib64/libmorpho_sensor_fusion.so",
+    required: ["bouquet_miui_libmorpho_sensor_fusion"],
+}
+
+prebuilt_overlay {
+    name: "MiuiCameraOverlay",
+    src: "product/overlay/MiuiCameraOverlay.apk",
+    filename_from_src: true,
+    product_specific: true,
+}
+
+cc_defaults {
+    name: "bouquet_miui_camera_jni_defaults",
+    soc_specific: true,
+    compile_multilib: "64",
+    // The donor uses app-local symlinks to renamed, unmodified vendor libraries.
+    // Their SONAMEs and legacy private platform dependencies differ from the install paths.
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    stl: "none",
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libCameraEffectJNI",
+    stem: "libCameraEffectJNI",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libCameraEffectJNI.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libarc_layer_sgl",
+    stem: "libarc_layer_sgl",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libarc_layer_sgl.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libarcsoft_wideselfie",
+    stem: "libarcsoft_wideselfie",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libarcsoft_wideselfie.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_algoup_jni.xiaomi",
+    stem: "libcamera_algoup_jni.xiaomi",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_algoup_jni.xiaomi.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_arcsoft_beautyshot",
+    stem: "libcamera_arcsoft_beautyshot",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_arcsoft_beautyshot.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_arcsoft_handgesture",
+    stem: "libcamera_arcsoft_handgesture",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_arcsoft_handgesture.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_beauty_mpbase",
+    stem: "libcamera_beauty_mpbase",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_beauty_mpbase.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_handgesture_mpbase",
+    stem: "libcamera_handgesture_mpbase",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_handgesture_mpbase.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_mianode_jni.xiaomi",
+    stem: "libcamera_mianode_jni.xiaomi",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_mianode_jni.xiaomi.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcamera_wideselfie_mpbase",
+    stem: "libcamera_wideselfie_mpbase",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcamera_wideselfie_mpbase.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libcom.xiaomi.camera.requestutil",
+    stem: "libcom.xiaomi.camera.requestutil",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libcom.xiaomi.camera.requestutil.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libhandengine.arcsoft",
+    stem: "libhandengine.arcsoft",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libhandengine.arcsoft.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libjni_arcsoft_beautyshot",
+    stem: "libjni_arcsoft_beautyshot",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libjni_arcsoft_beautyshot.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libjni_jpegutil_xiaomi",
+    stem: "libjni_jpegutil_xiaomi",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libjni_jpegutil_xiaomi.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libjni_wideselfie",
+    stem: "libjni_wideselfie",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libjni_wideselfie.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libmorpho_memory_allocator",
+    stem: "libmorpho_memory_allocator",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libmorpho_memory_allocator.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libmorpho_panorama_gp3",
+    stem: "libmorpho_panorama_gp3",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libmorpho_panorama_gp3.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "bouquet_miui_libmorpho_sensor_fusion",
+    stem: "libmorpho_sensor_fusion",
+    defaults: ["bouquet_miui_camera_jni_defaults"],
+    srcs: ["vendor/lib64/libmorpho_sensor_fusion.so"],
+}
