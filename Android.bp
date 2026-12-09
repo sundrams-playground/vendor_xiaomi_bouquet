@@ -28373,7 +28373,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libqxrsplitauxservice.qti.so",
             ],
             shared_libs: [
-                "libwfdservice_shim_tulip",
+                "libwfdservice_shim",
                 "libutils",
                 "libcutils",
                 "libaudioclient",
