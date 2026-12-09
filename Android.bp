@@ -6083,7 +6083,7 @@ cc_prebuilt_library_shared {
                 "libmpbase",
                 "libVDSuperPhotoAPI",
                 "libmibokeh_660",
-                "lineage.frameworks.displayservice@1.0",
+                "android.frameworks.displayservice@1.0",
                 "android.hidl.base@1.0",
                 "libhidlbase",
                 "libhidltransport",
